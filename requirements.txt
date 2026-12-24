@@ -1,0 +1,7 @@
+numpy==1.26.4
+opencv-contrib-python==4.10.0.84
+mediapipe==0.10.21
+scikit-learn==1.4.2
+Pillow==11.1.0
+jax==0.4.30
+jaxlib==0.4.30

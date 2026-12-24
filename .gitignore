@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.venv/
+venv/
+.env*
+dataset/
+finger_feature/
+features.npz
+*.model
+*.ttf
+*.ttc
+*.jpg
+*.png
+*.mp4
+.DS_Store
